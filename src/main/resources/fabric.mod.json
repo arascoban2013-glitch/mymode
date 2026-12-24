@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1, "id": "dungeonsmenu", "version": "0.3.0", "name": "Dungeons Menu",
+  "environment": "client",
+  "mixins": ["dungeonsmenu.mixins.json"],
+  "entrypoints": { "client": ["dev.dmenu.DungeonsMenu"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" },
+  "suggests": { "modmenu": "*" }
+}
