@@ -1,2 +1,0 @@
-{ "required": true, "package": "dev.dmenu.mixin", "compatibilityLevel": "JAVA_21",
-  "client": ["CameraMixin", "SplashMixin"], "injectors": { "defaultRequire": 1 } }
