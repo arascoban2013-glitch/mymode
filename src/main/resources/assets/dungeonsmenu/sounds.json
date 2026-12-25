@@ -1,0 +1,23 @@
+{
+ "intro": {
+  "sounds": [
+   {
+    "name": "dungeonsmenu:intro",
+    "stream": true
+   }
+  ]
+ },
+ "wind": {
+  "sounds": [
+   {
+    "name": "dungeonsmenu:wind",
+    "stream": true
+   }
+  ]
+ },
+ "hover": {
+  "sounds": [
+   "dungeonsmenu:hover"
+  ]
+ }
+}
